@@ -1,0 +1,208 @@
+{
+  "book": "《算术张量几何：从多体纠缠、克罗夫顿影子到阿代尔数论界》",
+  "author": "梁植华 (Zhihua Liang)",
+  "summary": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "Suite 01 (Ch.1): 多站点张量局部线性限制、跨割不交单位块与等切秩反例",
+      "status": "PASS",
+      "details": {
+        "flattening_kronecker_max_err": 1.7763568394002505e-15,
+        "crossing_label_cut_rank": 6,
+        "disjoint_identity_copies": 2,
+        "equal_cut_ranks_d4_vs_u4": [
+          4,
+          4,
+          4
+        ],
+        "equilateral_U4": 2.9624062518028906,
+        "equal_cut_ranks_ghz9_vs_wire_triangle": [
+          9,
+          9,
+          9
+        ],
+        "equal_cut_ranks_ghz2_vs_W": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "name": "Suite 02 (Ch.2): 拉格朗日插值、特征2分母崩塌与W张量同步边界秩提取",
+      "status": "PASS",
+      "details": {
+        "karatsuba_3point_identity": "exact",
+        "char2_node_collision_mod2": 0,
+        "w_synchronized_2copy_max_err": 7.216449660063518e-16,
+        "w_slice_pencil_jordan_nilpotent": true
+      }
+    },
+    {
+      "name": "Suite 03 (Ch.3): 柯西-克罗夫顿旋转影子积分、高斯宽度极坐标常数与直和双重计费",
+      "status": "PASS",
+      "details": {
+        "crofton_quadrilateral_abs_err": 1.3699574807901627e-10,
+        "gaussian_width_symbolic_prefactor": "1",
+        "direct_sum_J_at_d64": 9.522368,
+        "gibbs_bound_at_d64": 7.5
+      }
+    },
+    {
+      "name": "Suite 04 (Ch.4): 斯特拉森渐近谱、吉布斯变分KL恒等式与平面站点摆放极值",
+      "status": "PASS",
+      "details": {
+        "joint_entropy_equality_dimension": 3,
+        "gibbs_kl_variational_max_err": 1.6653345369377348e-15,
+        "idle_vertex_spectral_value": 1.587401052,
+        "ghz_vs_wire_direct_sum_at_d32": {
+          "H_GHZ": 7.5,
+          "H_U_upper": 7.3774
+        },
+        "optimal_triangle_ratio_peak": 1.5
+      }
+    },
+    {
+      "name": "Suite 05 (Ch.5): 二进秩一伪装矩阵构造与双误差行列式夹击秩下界",
+      "status": "PASS",
+      "details": {
+        "disguise_matrix_rank": 1,
+        "disguise_exact_b": 20,
+        "disguise_frob_L": 0.13997308,
+        "disguise_rank_lower_bound_tightness": 0.979925,
+        "two_error_forced_rank_lb_r8_q6_b2": 5.929525
+      }
+    },
+    {
+      "name": "Suite 06 (Ch.6): 张量幂合绑反例、二项尾巴切尔诺夫界与随机符号Gram各向同性",
+      "status": "PASS",
+      "details": {
+        "min_Z_partial_and_full": [
+          54,
+          48
+        ],
+        "bundled_binomial_exact_tail": 2.2791819308752036e-06,
+        "bundled_chernoff_upper_bound": 0.00014544278362409212,
+        "min_positive_2adic_exponent": 6,
+        "gram_isotropy_exact_err": 2.312964634635743e-17
+      }
+    },
+    {
+      "name": "Suite 07 (Ch.7): 实二次域二进单位共轭迹转移与d进制三维切片秩反例",
+      "status": "PASS",
+      "details": {
+        "trace_ideal_q4": 3264,
+        "z_sqrt2_dyadic_unit_congruence_verified_up_to_2pow": 4,
+        "cyclotomic_trace_sum_zero": true,
+        "base_d_unique_diagonal_count": 5,
+        "base_d_rank1_denominator_exponent_b": 72
+      }
+    },
+    {
+      "name": "Suite 08 (Ch.8): 有理域与高斯数域阿代尔乘积公式、射影高度不变性与多探针接力",
+      "status": "PASS",
+      "details": {
+        "diagonal_1_6_gap_at_scale_1": 1.4472519920978462,
+        "product_formula_tested_count": 4,
+        "projective_height_Q_base": 7.54051283,
+        "projective_height_scale_invariance_err": 1.7763568394002505e-15,
+        "relay_1_8_9_min_valuation_sum_bits": -6.169925
+      }
+    },
+    {
+      "name": "Suite 09 (Ch.9): abc根积对消、隐藏位置几何增益与一次性密码本掩码数位秩跳变",
+      "status": "PASS",
+      "details": {
+        "abc_cancellation_symbolic": "exact",
+        "hidden_position_gain_bits_m12": 1.792481,
+        "vandermonde_rank_Q_first_vs_mod_first": [
+          10,
+          5
+        ],
+        "otp_unmasked_vs_masked_rank": [
+          5,
+          25
+        ],
+        "otp_extra_digit_gain_bits": 2.321928
+      }
+    },
+    {
+      "name": "Suite 10 (Ch.10): 复对数周期单值群格点消零、共轭消元与消零滤子维数阶梯恒等式",
+      "status": "PASS",
+      "details": {
+        "period_monodromy_loops_verified": [
+          -2,
+          1,
+          3
+        ],
+        "bivariate_lattice_zero_implies_identically_zero": true,
+        "conjugate_product_Q_rational_coeffs": true,
+        "filtration_staircase_sum": 31,
+        "checkerboard_joint_zero_count": 0
+      }
+    },
+    {
+      "name": "Suite 11 (Ch.11): 同时阿代尔全尺度比较、有限环频率区间滤波与高次幂强数间隙",
+      "status": "PASS",
+      "details": {
+        "smith_factors_and_modular_ranks": [
+          [
+            1,
+            6,
+            60
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "simultaneous_sampled_max_overhead_bits": 1.052758,
+        "universal_probe_c0_bound": 0.409406,
+        "frequency_interval_const_annihilation_rel_err": 2.640299499001878e-16,
+        "beal_coprime_vs_noncoprime_hits_small_box": [
+          0,
+          13
+        ],
+        "powerful_count_up_to_20000": 267,
+        "emw_gap_exponent": 0.0513167
+      }
+    },
+    {
+      "name": "Suite 12 (Ch.12–15): 正插值、森林行列式、有限商与局部因子",
+      "status": "PASS",
+      "details": {
+        "quotient_images": [
+          2,
+          8,
+          9
+        ],
+        "point_counts_mod_3": [
+          6,
+          6,
+          2
+        ],
+        "local_ratio_mod_3": "1/9",
+        "sac_2axis_width_zero_detector": "exact (-E_12)",
+        "sac_3axis_forest_vs_cycle_interference": "verified (+2*s12*s23*s31)",
+        "sac_4axis_star_forest_matching_poly": "exact",
+        "e389_ap_traces": {
+          "3": -2,
+          "5": -3,
+          "7": -5,
+          "11": -4,
+          "13": -3,
+          "17": -6,
+          "19": 5,
+          "23": -4
+        },
+        "adelic_isogeny_det_phi": "39/35",
+        "adelic_volume_cancellation_err": 2.7755575615628914e-17
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "theorems": {
+    "ArithmeticTensorGeometry.abc_radical_cancellation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.base_d_diagonal_uniqueness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.bsd_split_torus_adelic_volume_cancellation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.cauchy_crofton_unit_segment_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.conjugate_trace_elimination": [
+      "propext"
+    ],
+    "ArithmeticTensorGeometry.cut_rank_local_monotonicity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.filtration_order_sum_eq_tail_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.gibbs_log_sum_exp_ge_branch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.gibbs_variational_free_energy_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.no_consecutive_even_powerful": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.pell_unit_even_power_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.rational_adelic_product_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.sac_forest_vs_cycle_riemann_roch_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.simultaneous_scale_expected_loss_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.triangle_detour_quadratic_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.triangle_detour_rationalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.two_error_rank_determinant_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArithmeticTensorGeometry.w_tensor_border_interpolation": [
+      "propext"
+    ]
+  }
+}

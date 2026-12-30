@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>算术张量几何 · 梁植华</title>
+<meta name="description" content="在线体验四个数学实验，试读《算术张量几何》的引言和前两章，下载 NumPy 实验与验证材料。">
+<meta name="theme-color" content="#f8f6ef">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+<link rel="canonical" href="https://scanline.cn/arithmetic-tensor-geometry/zh.html">
+<link rel="alternate" hreflang="en" href="https://scanline.cn/arithmetic-tensor-geometry/">
+<link rel="alternate" hreflang="zh-Hans" href="https://scanline.cn/arithmetic-tensor-geometry/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://scanline.cn/arithmetic-tensor-geometry/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scanline.cn/arithmetic-tensor-geometry/zh.html">
+<meta property="og:title" content="算术张量几何 · 梁植华">
+<meta property="og:description" content="在线体验四个数学实验，试读《算术张量几何》的引言和前两章，下载 NumPy 实验与验证材料。">
+<meta property="og:image" content="https://scanline.cn/arithmetic-tensor-geometry/cover-zh.jpg">
+<meta property="og:image:alt" content="算术张量几何 · 梁植华">
+<meta name="twitter:card" content="summary">
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="#top"><svg width="36" height="36" viewBox="-19 -19 38 38" fill="none" aria-hidden="true">
+<g stroke="#066657" stroke-width="1.2"><circle r="8.5" cx="-8.5"/><circle r="8.5" cx="8.5"/><circle r="8.5" cx="4.25" cy="-7.36"/><circle r="8.5" cx="-4.25" cy="-7.36"/><circle r="8.5" cx="4.25" cy="7.36"/><circle r="8.5" cx="-4.25" cy="7.36"/></g><path stroke="#b64116" stroke-width="1.8" d="M0 0L14 -6"/></svg>算术张量几何</a>
+<nav><a href="#explore">互动实验</a><a href="#routes">阅读路线</a><a href="#editions">版本</a><a href="#resources">代码与证明</a></nav>
+<a class="language" lang="en" href="index.html">English</a>
+</header>
+<main id="top">
+<section class="wrap hero">
+<div class="intro">
+<div class="eyebrow">梁植华 著　 / 　Arithmetic Tensor Geometry</div>
+<h1>两个张量，<br>三次测量都平手。</h1>
+<div class="question">一个能变成另一个吗？</div>
+<p>先手算两个矩阵的秩，再借三角形的影子找出切秩遗漏的信息。沿着这个问题走进数论，从实数与 <i>p</i> 进绝对值的比较，一直读到椭圆曲线。</p>
+<div class="actions"><a href="sample-zh.pdf" class="primary">免费试读　↗</a><a class="underline" href="#explore">动手做实验　↓</a></div>
+<small>引言和第一、二章　·　44 页　·　<a download href="sample-zh.pdf">下载 PDF</a></small>
+</div>
+<div class="object">
+<div class="rails" aria-hidden="true"></div>
+<a class="book" href="sample-zh.pdf"><img src="cover-zh.jpg" alt="梁植华《算术张量几何》，打开免费样章。"></a>
+</div>
+</section>
+<section id="explore" class="lab">
+<div class="wrap">
+<div class="sectionline"><span>01　/　互动实验室</span><small>无需安装，浏览器内计算</small></div>
+<div class="choices" aria-label="选择实验">
+<button data-demo="shadow" aria-pressed="true">旋转投影</button>
+<button data-demo="ranks" aria-pressed="false">展平切秩</button>
+<button data-demo="gibbs" aria-pressed="false">吉布斯权重</button>
+<button data-demo="adic" aria-pressed="false">两种绝对值</button>
+</div>
+<div class="experiment">
+<div><div class="eyebrow" id="chapter"></div><h2 id="prompt"></h2><p id="description"></p>
+<div id="inputs"></div>
+<button id="reset">↺　恢复初值</button>
+</div>
+<div class="instrument"><div id="graph"></div><div id="values" aria-live="polite"></div><p id="takeaway"></p></div>
+</div>
+<noscript>互动实验需要 JavaScript，PDF 和源码下载无需开启。</noscript>
+</div></section>
+<section class="wrap route" id="routes">
+<div class="sectionline"><span>02　/　阅读路线</span><small>十五章与附录</small></div>
+<h2>从你熟悉的问题读起</h2>
+<p>具备线性代数、微积分和基础概率知识即可起步。后半册会标明哪些推论依赖外部定理。</p>
+<div class="columns">
+<article><small>物理与量子信息</small><h3>局部观察能看到什么？</h3><p>从两个三体态出发，对比所有二分割，再考察同一个状态的三个边缘熵。</p><a href="#ranks">第 1、3、4 章　↗</a></article>
+<article><small>计算科学</small><h3>近似要付出什么代价？</h3><p>用插值提取张量幂，检查系数如何放大，并比较实误差与整除约束。</p><a href="#lab-02">第 2、5、6 章　↗</a></article>
+<article><small>数论与算术几何</small><h3>局部信息如何拼在一起？</h3><p>从乘积公式读到高度，辨认有限检验的局限，再沿椭圆曲线 389a1 梳理局部因子。</p><a href="#adic">第 7 至 15 章　↗</a></article>
+</div></section>
+<section id="editions" class="dark"><div class="wrap">
+<div class="sectionline"><span>03　/　版本与试读</span><small>试读阶段</small></div>
+<div class="two">
+<div><h2>走进全书</h2><p>完整版本正在准备中。两种语言的样章均含引言和前两章。</p>
+<div class="actions"><a href="sample-zh.pdf" lang="zh">中文试读　↗</a><a href="sample-en.pdf" lang="en">English sample　↗</a></div></div>
+<div class="formats">
+<div><strong>中文 · 第二版修订稿</strong><small>A4 彩色 PDF</small></div>
+<div><strong>英文 · 第一版</strong><small>7 × 10 英寸彩色 PDF，黑白及彩色平装校样</small></div>
+<div><strong>自学配套</strong><small>100 道习题 · 30 道详解 · 70 道提示与答案</small></div>
+</div>
+</div></div></section>
+<section class="wrap resources" id="resources">
+<div class="sectionline"><span>04　/　计算实验与验证</span><small>Python 3.10+ · NumPy</small></div>
+<div class="two"><div><h2>复现实验</h2>
+<p>可按章下载，也可取得完整实验包。解压后进入目录，安装 NumPy 并运行全部实验。</p>
+<pre>python3 -m pip install numpy
+python3 labs/run_all_labs.py</pre>
+<a class="primary" download href="ATG-labs.zip">实验与验证资料包　↓</a>
+</div><div class="downloads"><a id="lab-00" href="labs/crofton_preview.py" download>00　克罗夫顿热身 <span>PY ↓</span></a>
+<a id="lab-02" href="labs/ch02_lagrange_border_rank.py" download>02　插值与边界秩 <span>PY ↓</span></a>
+<a id="lab-03" href="labs/ch03_crofton_mean_width.py" download>03　平均宽度 <span>PY ↓</span></a>
+<a id="lab-04" href="labs/ch04_strassen_gibbs_placement.py" download>04　吉布斯权重与站点放置 <span>PY ↓</span></a>
+<a id="lab-05" href="labs/ch05_two_error_disguise_matrix.py" download>05　双误差比较 <span>PY ↓</span></a>
+<a id="lab-06" href="labs/ch06_modular_comparison_gram.py" download>06　模比较 <span>PY ↓</span></a>
+<a id="lab-07" href="labs/ch07_field_trace_slice_rank.py" download>07　域迹与切片秩 <span>PY ↓</span></a>
+<a id="lab-08" href="labs/ch08_adelic_height_relay.py" download>08　阿代尔高度 <span>PY ↓</span></a>
+<a id="lab-09" href="labs/ch09_hidden_pos_masked_digits.py" download>09　隐藏位置 <span>PY ↓</span></a>
+<a id="lab-11" href="labs/ch11_simultaneous_adelic_beal.py" download>11　同时比较 <span>PY ↓</span></a>
+<a id="lab-15" href="labs/ch15_synthetic_cohomology_bsd.py" download>15　森林行列式与 BSD <span>PY ↓</span></a></div></div>
+<div class="two checks"><div><h3>验证覆盖了什么？</h3>
+<p>12 组检验覆盖有限算例和符号恒等式。Lean 文件在列明的假设下证明 18 条基础引理。验证范围仅限这些检验和声明。</p>
+</div><div class="downloads"><a href="verification/verify_atg.py" download>NumPy 与 SymPy 验证 <span>PY ↓</span></a><a href="verification/verification_report.json">验证报告 <span>JSON ↗</span></a><a href="verification/lean4/ArithmeticTensorGeometry.lean" download>基础引理 <span>Lean 4 ↓</span></a><a href="verification/lean4/axioms.json">公理审计 <span>JSON ↗</span></a></div></div>
+<details><summary>校订记录</summary><p>图 1.1 与试读采用四维三线和。三条三态连线取张量积时，文中校准的平面泛函对它和九维共享标签的取值相同。第 4.5.1 节中，四维三线和的值为 (5/2) log₂ 3 − 1。</p></details>
+</section>
+</main>
+<footer class="wrap"><span>© 2026　梁植华　·　<a href="https://orcid.org/0000-0001-6027-6883">ORCID ↗</a></span><a href="#top">回到顶部　↑</a></footer>
+</body></html>
