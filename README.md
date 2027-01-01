@@ -2,6 +2,8 @@
 
 [English companion](https://scanline.cn/arithmetic-tensor-geometry/) · [中文互动站](https://scanline.cn/arithmetic-tensor-geometry/zh.html)
 
+[Amazon Paperback](https://www.amazon.com/dp/B0HYF2PCZN) · [Amazon Kindle](https://www.amazon.com/dp/B0HYDZVQ4T) · [English PDF (Leanpub)](https://leanpub.com/arithmetic-tensor-geometry) · [Chinese PDF (Leanpub)](https://leanpub.com/arithmetic-tensor-geometry-zh)
+
 Zhihua Liang · 梁植华
 
 Open index.html for English or zh.html for Chinese in the website package. Both work offline. The smaller labs archive contains the computational materials only.
